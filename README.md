@@ -23,6 +23,10 @@ Font, colours and layout live in `~/.config/fuzzel/fuzzel.ini`. Fuzzel doubles a
 Your own changes in the activated user copy survive synchronisation; new differing defaults appear as `.pacnew`.
 See [update and recovery](https://aco-arch-dotfiles.readthedocs.io/en/latest/verification/).
 
+### Theme
+
+Colours, fonts and rounding come from [aco-theme](https://github.com/Akademie-Olympia/aco-theme): the templates in `aco-theme/` are rendered to `~/.config/aco/theme/fuzzel/` and included from here, so this config only holds behaviour and layout. Switch with `aco-theme mode|accent|transparency`; personal overrides go into `~/.config/aco/theme.local.conf`.
+
 [![Package safety](https://github.com/Akademie-Olympia/aco-fuzzel/actions/workflows/package.yml/badge.svg)](https://github.com/Akademie-Olympia/aco-fuzzel/actions/workflows/package.yml)
 
 [MIT licence](LICENSE).
